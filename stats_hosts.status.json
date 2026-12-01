@@ -1,18 +1,26 @@
 {
-  "checked_at": "2026-11-30T13:56:22Z",
+  "checked_at": "2026-12-01T05:51:47Z",
   "username": "bitflicker64",
   "slots": {
     "stats": {
-      "url": "https://github-readme-stats.vercel.app/api?username=bitflicker64&show_icons=true&theme=transparent&hide_border=true&title_color=38C2FF&text_color=BDC3CF&icon_color=38C2FF&count_private=true&include_all_commits=true",
-      "host": "github-readme-stats.vercel.app",
+      "url": "https://github-readme-stats-one-bice.vercel.app/api?username=bitflicker64&show_icons=true&theme=transparent&hide_border=true&title_color=38C2FF&text_color=BDC3CF&icon_color=38C2FF&count_private=true&include_all_commits=true",
+      "host": "github-readme-stats-one-bice.vercel.app",
       "healthy": true,
       "tried": [
         {
           "url": "https://github-readme-stats.vercel.app/api?username=bitflicker64&show_icons=true&theme=transparent&hide_border=true&title_color=38C2FF&text_color=BDC3CF&icon_color=38C2FF&count_private=true&include_all_commits=true",
           "host": "github-readme-stats.vercel.app",
+          "ok": false,
+          "status": 503,
+          "bytes": 0,
+          "error": "The deployment is currently unavailable  DEPLOYMENT_PAUSED  sfo1::pdr4n-1796104307000-4b906dbf53f1 "
+        },
+        {
+          "url": "https://github-readme-stats-one-bice.vercel.app/api?username=bitflicker64&show_icons=true&theme=transparent&hide_border=true&title_color=38C2FF&text_color=BDC3CF&icon_color=38C2FF&count_private=true&include_all_commits=true",
+          "host": "github-readme-stats-one-bice.vercel.app",
           "ok": true,
           "status": 200,
-          "bytes": 7739,
+          "bytes": 7613,
           "error": ""
         }
       ]
@@ -33,16 +41,24 @@
       ]
     },
     "langs": {
-      "url": "https://github-readme-stats.vercel.app/api/top-langs/?username=bitflicker64&layout=compact&theme=transparent&hide_border=true&title_color=38C2FF&text_color=BDC3CF&card_width=445",
-      "host": "github-readme-stats.vercel.app",
+      "url": "https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=bitflicker64&layout=compact&theme=transparent&hide_border=true&title_color=38C2FF&text_color=BDC3CF&card_width=445",
+      "host": "github-readme-stats-one-bice.vercel.app",
       "healthy": true,
       "tried": [
         {
           "url": "https://github-readme-stats.vercel.app/api/top-langs/?username=bitflicker64&layout=compact&theme=transparent&hide_border=true&title_color=38C2FF&text_color=BDC3CF&card_width=445",
           "host": "github-readme-stats.vercel.app",
+          "ok": false,
+          "status": 503,
+          "bytes": 0,
+          "error": "The deployment is currently unavailable  DEPLOYMENT_PAUSED  sfo1::ww4bp-1796104307633-f83648575ef9 "
+        },
+        {
+          "url": "https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=bitflicker64&layout=compact&theme=transparent&hide_border=true&title_color=38C2FF&text_color=BDC3CF&card_width=445",
+          "host": "github-readme-stats-one-bice.vercel.app",
           "ok": true,
           "status": 200,
-          "bytes": 5728,
+          "bytes": 4975,
           "error": ""
         }
       ]
@@ -58,7 +74,7 @@
           "ok": false,
           "status": 402,
           "bytes": 0,
-          "error": "Payment required  DEPLOYMENT_DISABLED  pdx1::khhxt-1796046982542-bd21399ca2f1 "
+          "error": "Payment required  DEPLOYMENT_DISABLED  sfo1::fq5lc-1796104307689-77ce02500064 "
         }
       ]
     }
