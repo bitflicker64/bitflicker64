@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T12:34:17Z",
+  "checked_at": "2026-12-20T19:23:15Z",
   "username": "bitflicker64",
   "slots": {
     "stats": {
@@ -58,7 +58,7 @@
           "ok": false,
           "status": 402,
           "bytes": 0,
-          "error": "Payment required  DEPLOYMENT_DISABLED  iad1::gngwv-1797770057580-758b7e09475a "
+          "error": "Payment required  DEPLOYMENT_DISABLED  sfo1::krdcl-1797794595297-eb4426154af3 "
         }
       ]
     }
