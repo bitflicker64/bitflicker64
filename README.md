@@ -43,10 +43,10 @@ Live snapshot of open pull requests in upstream orgs (auto-refreshed).
 - [apache/hugegraph#3376](https://github.com/apache/hugegraph/pull/3376) — feat(pd): commit schema keys and a per-graph record as one raft entry
 - [apache/hugegraph-doc#560](https://github.com/apache/hugegraph-doc/pull/560) — docs(helm): list Helm under Operate and fix optional engine details
 - [containerd/containerd#13576](https://github.com/containerd/containerd/pull/13576) — content: support size based filtering in AdaptInfo
-- [kubernetes/kubernetes#142241](https://github.com/kubernetes/kubernetes/pull/142241) — Mask static pod URL headers served by kubelet /configz
 - [kubernetes/kubernetes#142240](https://github.com/kubernetes/kubernetes/pull/142240) — controller: pad the pod template hash to a fixed length
 - [chaos-mesh/chaos-mesh#4930](https://github.com/chaos-mesh/chaos-mesh/pull/4930) — chore(ui): remove stale jss-to-styled codemod comment
 - [chaos-mesh/chaos-mesh#4929](https://github.com/chaos-mesh/chaos-mesh/pull/4929) — fix(ui): add dedicated icon for BlockChaos
+- [sustainable-computing-io/kepler#2861](https://github.com/sustainable-computing-io/kepler/pull/2861) — feat(resource): resolve container names from the runtime socket
 - [deepchem/deepchem#5031](https://github.com/deepchem/deepchem/pull/5031) — [Docs] Add contributing your first featurizer developer guide
 - [NousResearch/hermes-agent#44751](https://github.com/NousResearch/hermes-agent/pull/44751) — fix(cron): add seconds support and honor sub-minute schedules
 - [SakanaAI/LanguageEvolution#6](https://github.com/SakanaAI/LanguageEvolution/pull/6) — fix: rename stem_and_suffix to stem_and_affix in tests
@@ -64,4 +64,4 @@ Java · Go · Python · JavaScript · SQL · Spring Boot · Kubernetes · Docker
 
 ---
 
-<sub>Auto-updated 2026-12-22 02:43 UTC · [workflow](.github/workflows/update-readme.yml)</sub>
+<sub>Auto-updated 2026-12-22 10:27 UTC · [workflow](.github/workflows/update-readme.yml)</sub>
