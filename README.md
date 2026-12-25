@@ -29,7 +29,7 @@ Currently contributing around Kubernetes, containerd, Cilium, and chaos/observab
 
 | Project | PRs | Focus |
 | --- | --- | --- |
-| [Apache HugeGraph ecosystem](https://github.com/pulls?q=is%3Apr+author%3Abitflicker64+org%3Aapache+hugegraph) | 93 merged · 12 open | Docker healthchecks, process supervision, bridge networking, CI, auth, and ops docs.<br><sub>Latest: <a href="https://github.com/apache/hugegraph/pull/3481">#3481</a> — fix(server): keep schema caches current across HStore Servers</sub> |
+| [Apache HugeGraph ecosystem](https://github.com/pulls?q=is%3Apr+author%3Abitflicker64+org%3Aapache+hugegraph) | 93 merged · 15 open | Docker healthchecks, process supervision, bridge networking, CI, auth, and ops docs.<br><sub>Latest: <a href="https://github.com/apache/hugegraph/pull/3481">#3481</a> — fix(server): keep schema caches current across HStore Servers</sub> |
 | [Cilium / Hubble](https://github.com/cilium/cilium/pulls?q=is%3Apr+author%3Abitflicker64) | 7 merged | Hubble metrics label parsing, docs fixes, contributor tooling cleanup.<br><sub>Latest: <a href="https://github.com/cilium/cilium/pull/48870">#48870</a> — helm: allow removing port 80 from the cilium-ingress service</sub> |
 | [containerd](https://github.com/containerd/containerd/pulls?q=is%3Apr+author%3Abitflicker64) | 0 merged | Content-store size filtering (`AdaptInfo`) and CRI-adjacent work. |
 | [Kubernetes ecosystem](https://github.com/pulls?q=is%3Apr+author%3Abitflicker64+(repo%3Akubernetes%2Fkubernetes+OR+repo%3Achaos-mesh%2Fchaos-mesh+OR+repo%3Asustainable-computing-io%2Fkepler+OR+repo%3Apipe-cd%2Fpipecd)) | 7 merged · 4 open | Cluster tooling, chaos e2e hygiene, energy exporter manifests, CD docs.<br><sub>Latest: <a href="https://github.com/sustainable-computing-io/kepler/pull/2600">#2600</a> — ci: add a GPU e2e workflow for the CNCF A10 runner</sub> |
@@ -38,6 +38,9 @@ Currently contributing around Kubernetes, containerd, Cilium, and chaos/observab
 
 Live snapshot of open pull requests in upstream orgs (auto-refreshed).
 
+- [apache/hugegraph#3590](https://github.com/apache/hugegraph/pull/3590) — fix(server): align auth manager rules with the REST API
+- [apache/hugegraph#3589](https://github.com/apache/hugegraph/pull/3589) — fix(server): keep the white IP list in PD
+- [apache/hugegraph#3588](https://github.com/apache/hugegraph/pull/3588) — fix(server): follow user changes made through another Server
 - [apache/hugegraph#3587](https://github.com/apache/hugegraph/pull/3587) — chore(rpc): upgrade SOFARPC to 5.12.0
 - [apache/hugegraph#3586](https://github.com/apache/hugegraph/pull/3586) — fix(store): keep staged writes when a store node changes
 - [apache/hugegraph#3584](https://github.com/apache/hugegraph/pull/3584) — fix(docker): keep PD and Store ports internal in the HA example
@@ -47,9 +50,6 @@ Live snapshot of open pull requests in upstream orgs (auto-refreshed).
 - [apache/hugegraph#3383](https://github.com/apache/hugegraph/pull/3383) — fix(pd): wait for a ReadIndex before serving get and scanPrefix
 - [apache/hugegraph#3382](https://github.com/apache/hugegraph/pull/3382) — fix(pd): make the TTL cleanup delete the expired key under its marker
 - [apache/hugegraph#3376](https://github.com/apache/hugegraph/pull/3376) — feat(pd): commit schema keys and a per-graph record as one raft entry
-- [apache/hugegraph-doc#594](https://github.com/apache/hugegraph-doc/pull/594) — docs(docker): update the HA Compose pages for internal PD and Store
-- [apache/hugegraph-doc#593](https://github.com/apache/hugegraph-doc/pull/593) — docs(auth): describe who can use the user APIs
-- [apache/hugegraph-doc#560](https://github.com/apache/hugegraph-doc/pull/560) — docs(helm): list Helm under Operate and fix optional engine details
 
 ## Stats
 
@@ -64,4 +64,4 @@ Java · Go · Python · JavaScript · SQL · Spring Boot · Kubernetes · Docker
 
 ---
 
-<sub>Auto-updated 2026-12-25 18:48 UTC · [workflow](.github/workflows/update-readme.yml)</sub>
+<sub>Auto-updated 2026-12-25 22:30 UTC · [workflow](.github/workflows/update-readme.yml)</sub>
