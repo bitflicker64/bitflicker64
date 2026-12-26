@@ -49,7 +49,7 @@ Live snapshot of open pull requests in upstream orgs (auto-refreshed).
 - [apache/hugegraph#3575](https://github.com/apache/hugegraph/pull/3575) — fix(store): do not report success when Raft has not finished
 - [apache/hugegraph#3383](https://github.com/apache/hugegraph/pull/3383) — fix(pd): wait for a ReadIndex before serving get and scanPrefix
 - [apache/hugegraph#3382](https://github.com/apache/hugegraph/pull/3382) — fix(pd): make the TTL cleanup delete the expired key under its marker
-- [apache/hugegraph#3376](https://github.com/apache/hugegraph/pull/3376) — feat(pd): commit schema keys and a per-graph record as one raft entry
+- [apache/hugegraph-doc#595](https://github.com/apache/hugegraph-doc/pull/595) — fix(dist): validate the eight HugeGraph 1.8.0 release archives
 
 ## Stats
 
@@ -64,4 +64,4 @@ Java · Go · Python · JavaScript · SQL · Spring Boot · Kubernetes · Docker
 
 ---
 
-<sub>Auto-updated 2026-12-26 17:43 UTC · [workflow](.github/workflows/update-readme.yml)</sub>
+<sub>Auto-updated 2026-12-26 21:26 UTC · [workflow](.github/workflows/update-readme.yml)</sub>
