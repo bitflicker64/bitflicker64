@@ -29,7 +29,7 @@ Currently contributing around Kubernetes, containerd, Cilium, and chaos/observab
 
 | Project | PRs | Focus |
 | --- | --- | --- |
-| [Apache HugeGraph ecosystem](https://github.com/pulls?q=is%3Apr+author%3Abitflicker64+org%3Aapache+hugegraph) | 100 merged · 14 open | Docker healthchecks, process supervision, bridge networking, CI, auth, and ops docs.<br><sub>Latest: <a href="https://github.com/apache/hugegraph/pull/3576">#3576</a> — fix(server): align user API permissions and responses</sub> |
+| [Apache HugeGraph ecosystem](https://github.com/pulls?q=is%3Apr+author%3Abitflicker64+org%3Aapache+hugegraph) | 100 merged · 16 open | Docker healthchecks, process supervision, bridge networking, CI, auth, and ops docs.<br><sub>Latest: <a href="https://github.com/apache/hugegraph/pull/3576">#3576</a> — fix(server): align user API permissions and responses</sub> |
 | [Cilium / Hubble](https://github.com/cilium/cilium/pulls?q=is%3Apr+author%3Abitflicker64) | 7 merged | Hubble metrics label parsing, docs fixes, contributor tooling cleanup.<br><sub>Latest: <a href="https://github.com/cilium/cilium/pull/48870">#48870</a> — helm: allow removing port 80 from the cilium-ingress service</sub> |
 | [containerd](https://github.com/containerd/containerd/pulls?q=is%3Apr+author%3Abitflicker64) | 0 merged | Content-store size filtering (`AdaptInfo`) and CRI-adjacent work. |
 | [Kubernetes ecosystem](https://github.com/pulls?q=is%3Apr+author%3Abitflicker64+(repo%3Akubernetes%2Fkubernetes+OR+repo%3Achaos-mesh%2Fchaos-mesh+OR+repo%3Asustainable-computing-io%2Fkepler+OR+repo%3Apipe-cd%2Fpipecd)) | 7 merged · 4 open | Cluster tooling, chaos e2e hygiene, energy exporter manifests, CD docs.<br><sub>Latest: <a href="https://github.com/sustainable-computing-io/kepler/pull/2600">#2600</a> — ci: add a GPU e2e workflow for the CNCF A10 runner</sub> |
@@ -38,6 +38,8 @@ Currently contributing around Kubernetes, containerd, Cilium, and chaos/observab
 
 Live snapshot of open pull requests in upstream orgs (auto-refreshed).
 
+- [apache/hugegraph#3610](https://github.com/apache/hugegraph/pull/3610) — fix(server): turn off vertex and edge caches on shared storage
+- [apache/hugegraph#3609](https://github.com/apache/hugegraph/pull/3609) — fix(server): keep correct range index entries during cleanup
 - [apache/hugegraph#3606](https://github.com/apache/hugegraph/pull/3606) — fix(server): let one server create the system schema
 - [apache/hugegraph#3590](https://github.com/apache/hugegraph/pull/3590) — fix(server): align auth manager rules with the REST API
 - [apache/hugegraph#3589](https://github.com/apache/hugegraph/pull/3589) — fix(server): keep the white IP list in PD
@@ -48,8 +50,6 @@ Live snapshot of open pull requests in upstream orgs (auto-refreshed).
 - [apache/hugegraph#3383](https://github.com/apache/hugegraph/pull/3383) — fix(pd): wait for a ReadIndex before serving get and scanPrefix
 - [apache/hugegraph#3382](https://github.com/apache/hugegraph/pull/3382) — fix(pd): make the TTL cleanup delete the expired key under its marker
 - [apache/hugegraph-doc#600](https://github.com/apache/hugegraph-doc/pull/600) — docs: describe the white_ip.list option
-- [apache/hugegraph-doc#596](https://github.com/apache/hugegraph-doc/pull/596) — fix(dist): verify the SDK used to rebuild Computer
-- [apache/hugegraph-doc#595](https://github.com/apache/hugegraph-doc/pull/595) — fix(dist): validate the eight HugeGraph 1.8.0 release archives
 
 ## Stats
 
@@ -64,4 +64,4 @@ Java · Go · Python · JavaScript · SQL · Spring Boot · Kubernetes · Docker
 
 ---
 
-<sub>Auto-updated 2026-12-27 21:54 UTC · [workflow](.github/workflows/update-readme.yml)</sub>
+<sub>Auto-updated 2026-12-28 01:19 UTC · [workflow](.github/workflows/update-readme.yml)</sub>
