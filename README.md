@@ -17,7 +17,7 @@ Member of GitHub's [Maintainer Community](https://github.blog/open-source/mainta
 
 Maintainer and Technical Committee member on [Kepler](https://github.com/sustainable-computing-io/kepler), a CNCF Sandbox project that measures the energy use of Kubernetes workloads. I work on its GPU device layer, Helm manifests and e2e/CI, and review across the project.
 
-I work on reliable infrastructure: Docker/ops tooling, networking observability, and production graph systems. **172 merged upstream PRs** across the Apache HugeGraph ecosystem, Cilium, PipeCD, and others — healthchecks, process supervision, networking, auth, CI, and docs that keep systems operable.
+I work on reliable infrastructure: Docker/ops tooling, networking observability, and production graph systems. **180 merged upstream PRs** across the Apache HugeGraph ecosystem, Cilium, PipeCD, and others — healthchecks, process supervision, networking, auth, CI, and docs that keep systems operable.
 
 Currently contributing around Kubernetes, containerd, Cilium, and chaos/observability tooling.
 
@@ -29,7 +29,7 @@ Currently contributing around Kubernetes, containerd, Cilium, and chaos/observab
 
 | Project | PRs | Focus |
 | --- | --- | --- |
-| [Apache HugeGraph ecosystem](https://github.com/pulls?q=is%3Apr+author%3Abitflicker64+org%3Aapache+hugegraph) | 121 merged · 16 open | Docker healthchecks, process supervision, bridge networking, CI, auth, and ops docs.<br><sub>Latest: <a href="https://github.com/apache/hugegraph-toolchain/pull/1045">#1045</a> — docs(dist): clarify Hubble frontend MIT and ISC declarations</sub> |
+| [Apache HugeGraph ecosystem](https://github.com/pulls?q=is%3Apr+author%3Abitflicker64+org%3Aapache+hugegraph) | 129 merged · 13 open | Docker healthchecks, process supervision, bridge networking, CI, auth, and ops docs.<br><sub>Latest: <a href="https://github.com/apache/hugegraph-toolchain/pull/1048">#1048</a> — fix(client, hubble): preserve schema errors and clarify query permi…</sub> |
 | [Cilium / Hubble](https://github.com/cilium/cilium/pulls?q=is%3Apr+author%3Abitflicker64) | 7 merged | Hubble metrics label parsing, docs fixes, contributor tooling cleanup.<br><sub>Latest: <a href="https://github.com/cilium/cilium/pull/48870">#48870</a> — helm: allow removing port 80 from the cilium-ingress service</sub> |
 | [containerd](https://github.com/containerd/containerd/pulls?q=is%3Apr+author%3Abitflicker64) | 0 merged | Content-store size filtering (`AdaptInfo`) and CRI-adjacent work. |
 | [Kubernetes ecosystem](https://github.com/pulls?q=is%3Apr+author%3Abitflicker64+(repo%3Akubernetes%2Fkubernetes+OR+repo%3Achaos-mesh%2Fchaos-mesh+OR+repo%3Asustainable-computing-io%2Fkepler+OR+repo%3Apipe-cd%2Fpipecd)) | 7 merged · 4 open | Cluster tooling, chaos e2e hygiene, energy exporter manifests, CD docs.<br><sub>Latest: <a href="https://github.com/sustainable-computing-io/kepler/pull/2600">#2600</a> — ci: add a GPU e2e workflow for the CNCF A10 runner</sub> |
@@ -38,7 +38,6 @@ Currently contributing around Kubernetes, containerd, Cilium, and chaos/observab
 
 Live snapshot of open pull requests in upstream orgs (auto-refreshed).
 
-- [apache/hugegraph#3655](https://github.com/apache/hugegraph/pull/3655) — fix(helm): recover PD connections after Pod IP changes and check storage readiness
 - [apache/hugegraph#3633](https://github.com/apache/hugegraph/pull/3633) — fix(core): don't lose updates or removals in a transaction
 - [apache/hugegraph#3627](https://github.com/apache/hugegraph/pull/3627) — fix(server): lock the row during a single REST update
 - [apache/hugegraph#3625](https://github.com/apache/hugegraph/pull/3625) — fix(store): keep a graph that was dropped and created again
@@ -48,8 +47,9 @@ Live snapshot of open pull requests in upstream orgs (auto-refreshed).
 - [apache/hugegraph#3612](https://github.com/apache/hugegraph/pull/3612) — fix(server): keep schema changes made through two Servers
 - [apache/hugegraph#3609](https://github.com/apache/hugegraph/pull/3609) — fix(server): keep correct range index entries during cleanup
 - [apache/hugegraph#3606](https://github.com/apache/hugegraph/pull/3606) — fix(server): let one server create the system schema
-- [apache/hugegraph#3577](https://github.com/apache/hugegraph/pull/3577) — fix(server): keep logout state in shared storage
 - [apache/hugegraph#3383](https://github.com/apache/hugegraph/pull/3383) — fix(pd): wait for a ReadIndex before serving get and scanPrefix
+- [apache/hugegraph#3382](https://github.com/apache/hugegraph/pull/3382) — fix(pd): make the TTL cleanup delete the expired key under its marker
+- [apache/hugegraph-doc#604](https://github.com/apache/hugegraph-doc/pull/604) — docs(auth): clarify logout propagation time
 
 ## Stats
 
@@ -64,4 +64,4 @@ Java · Go · Python · JavaScript · SQL · Spring Boot · Kubernetes · Docker
 
 ---
 
-<sub>Auto-updated 2026-12-30 17:07 UTC · [workflow](.github/workflows/update-readme.yml)</sub>
+<sub>Auto-updated 2026-12-30 23:18 UTC · [workflow](.github/workflows/update-readme.yml)</sub>
