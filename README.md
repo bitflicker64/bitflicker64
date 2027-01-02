@@ -17,7 +17,7 @@ Member of GitHub's [Maintainer Community](https://github.blog/open-source/mainta
 
 Maintainer and Technical Committee member on [Kepler](https://github.com/sustainable-computing-io/kepler), a CNCF Sandbox project that measures the energy use of Kubernetes workloads. I work on its GPU device layer, Helm manifests and e2e/CI, and review across the project.
 
-I work on reliable infrastructure: Docker/ops tooling, networking observability, and production graph systems. **219 merged upstream PRs** across the Apache HugeGraph ecosystem, Cilium, PipeCD, and others — healthchecks, process supervision, networking, auth, CI, and docs that keep systems operable.
+I work on reliable infrastructure: Docker/ops tooling, networking observability, and production graph systems. **220 merged upstream PRs** across the Apache HugeGraph ecosystem, Cilium, PipeCD, and others — healthchecks, process supervision, networking, auth, CI, and docs that keep systems operable.
 
 Currently contributing around Kubernetes, containerd, Cilium, and chaos/observability tooling.
 
@@ -64,4 +64,4 @@ Java · Go · Python · JavaScript · SQL · Spring Boot · Kubernetes · Docker
 
 ---
 
-<sub>Auto-updated 2027-01-02 04:59 UTC · [workflow](.github/workflows/update-readme.yml)</sub>
+<sub>Auto-updated 2027-01-02 06:42 UTC · [workflow](.github/workflows/update-readme.yml)</sub>
